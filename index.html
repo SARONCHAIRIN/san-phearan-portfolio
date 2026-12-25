@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sam Phearann — Year 3 IT Student Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Sam Phearann, a Year 3 Information Technology student in Phnom Penh, Cambodia seeking internships and junior IT roles."
+    />
+    <meta property="og:title" content="Sam Phearann — Year 3 IT Student Portfolio" />
+    <meta
+      property="og:description"
+      content="Portfolio of Sam Phearann, a Year 3 Information Technology student in Phnom Penh, Cambodia seeking internships and junior IT roles."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#f7f8fc] text-slate-900 dark:bg-[#08020f] dark:text-slate-100 antialiased selection:bg-violet-500/25 selection:text-violet-800 dark:selection:text-violet-200 transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
